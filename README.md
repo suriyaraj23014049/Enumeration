@@ -73,7 +73,7 @@ Enumerate general DNS records for a given domain (MX, SOA, NS, A, AAAA, SPF , TX
 Perform common SRV Record Enumeration
 Top level domain expansion
 ## OUTPUT:
-<img width="960" height="799" alt="image" src="https://github.com/user-attachments/assets/36b91d6f-59ec-4313-af97-5058c64c9a00" />
+<img width="960" height="876" alt="dnsrecon" src="images/dnsrecon.png" />
 
 
 ##dnsenum
@@ -90,33 +90,33 @@ Calculate C class domain network ranges and perform whois queries on them (threa
 Perform reverse lookups on netranges (C class or/and whois netranges) (threaded).
 Write to domain_ips.txt file ip-blocks.
 This program is useful for pentesters, ethical hackers and forensics experts. It also can be used for security tests.
-<img width="902" height="896" alt="image" src="https://github.com/user-attachments/assets/40c401c6-7ea1-4e56-91be-02311a0d9ada" />
+<img width="902" height="813" alt="dnsenum" src="images/dnsenum.png" />
 
 ##SMTP User Enumeration – smtp-user-enum
 ## Create username list and VRFY enumeration
 
 
-<img width="701" height="413" alt="image" src="https://github.com/user-attachments/assets/887ba4c8-fd00-46a4-ae03-b6dc6c3761d4" />
+<img width="701" height="446" alt="smtp-vrfy" src="images/smtp-vrfy.png" />
 
 
 ## RCPT enumeration
 
-<img width="764" height="412" alt="image" src="https://github.com/user-attachments/assets/99f6ff2c-9a9b-4384-bba4-f2f4b0ceddfe" />
+<img width="764" height="445" alt="smtp-rcpt" src="images/smtp-rcpt.png" />
 
 
 ##EXPN enumeration
 
-<img width="746" height="377" alt="image" src="https://github.com/user-attachments/assets/a65892bd-a268-438a-b7ac-c380f50bd2d9" />
+<img width="746" height="414" alt="smtp-expn" src="images/smtp-expn.png" />
 
 
 ##Telnet for SMTP Enumeration
 
-<img width="448" height="390" alt="image" src="https://github.com/user-attachments/assets/6ff86eae-c98e-4988-8656-a0bd6f5791e0" />
+<img width="448" height="452" alt="smtp-telnet" src="images/smtp-telnet.png" />
 
 ##Nmap – smtp-enum-users.nse
 
 
-<img width="690" height="192" alt="image" src="https://github.com/user-attachments/assets/92ac1b92-5e57-4d6a-8761-09dc29ad6c10" />
+<img width="690" height="224" alt="nmap-smtp-enum-users" src="images/nmap-smtp-enum-users.png" />
 
 
 ## RESULT:
