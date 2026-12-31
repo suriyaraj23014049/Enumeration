@@ -65,8 +65,6 @@ cache: This operator allows you to view the cached version of a page. For exampl
 
 # DNS Enumeration
 
-The DNS and SMTP enumeration commands below were run in GitHub Codespaces (Ubuntu) instead of Kali Linux.
-
 
 ## DNS Recon
 provides the ability to perform:
@@ -75,7 +73,7 @@ Enumerate general DNS records for a given domain (MX, SOA, NS, A, AAAA, SPF , TX
 Perform common SRV Record Enumeration
 Top level domain expansion
 ## OUTPUT:
-Command: `dnsrecon -d google.com`
+Command: `dnsrecon -d google.com` (run in GitHub Codespaces, Ubuntu)
 
 ![dnsrecon output](images/dnsrecon.png)
 
@@ -94,53 +92,33 @@ Calculate C class domain network ranges and perform whois queries on them (threa
 Perform reverse lookups on netranges (C class or/and whois netranges) (threaded).
 Write to domain_ips.txt file ip-blocks.
 This program is useful for pentesters, ethical hackers and forensics experts. It also can be used for security tests.
-
-Command: `timeout 60 dnsenum --enum google.com`
-
-![dnsenum output](images/dnsenum.png)
+<img width="902" height="896" alt="image" src="https://github.com/user-attachments/assets/40c401c6-7ea1-4e56-91be-02311a0d9ada" />
 
 ## SMTP User Enumeration – smtp-user-enum
 ## Create username list and VRFY enumeration
 
 
-
-Command: `perl smtp-user-enum.pl -M VRFY -U smtp_users.txt -t 127.0.0.1`
-
-![vrfy output](images/vrfy.png)
+<img width="701" height="413" alt="image" src="https://github.com/user-attachments/assets/887ba4c8-fd00-46a4-ae03-b6dc6c3761d4" />
 
 
 ## RCPT enumeration
 
-
-Command: `perl smtp-user-enum.pl -M RCPT -U smtp_users.txt -t 127.0.0.1`
-
-![rcpt output](images/rcpt.png)
+<img width="764" height="412" alt="image" src="https://github.com/user-attachments/assets/99f6ff2c-9a9b-4384-bba4-f2f4b0ceddfe" />
 
 
 ## EXPN enumeration
 
-
-Command: `perl smtp-user-enum.pl -M EXPN -U smtp_users.txt -t 127.0.0.1`
-
-![expn output](images/expn.png)
+<img width="746" height="377" alt="image" src="https://github.com/user-attachments/assets/a65892bd-a268-438a-b7ac-c380f50bd2d9" />
 
 
 ## Telnet for SMTP Enumeration
 
-
-Command: `telnet 127.0.0.1 25`
-
-SMTP commands sent: `EHLO kali.local`, `VRFY suriyaraj`, `QUIT`
-
-![telnet output](images/telnet.png)
+<img width="448" height="390" alt="image" src="https://github.com/user-attachments/assets/6ff86eae-c98e-4988-8656-a0bd6f5791e0" />
 
 ## Nmap – smtp-enum-users.nse
 
 
-
-Command: `nmap -p 25 --script smtp-enum-users 127.0.0.1`
-
-![nmap output](images/nmap.png)
+<img width="690" height="192" alt="image" src="https://github.com/user-attachments/assets/92ac1b92-5e57-4d6a-8761-09dc29ad6c10" />
 
 
 ## RESULT:
