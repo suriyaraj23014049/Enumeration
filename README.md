@@ -63,20 +63,22 @@ link: This operator allows you to search for pages that link to a specific URL. 
 
 cache: This operator allows you to view the cached version of a page. For example, "cache:example.com" would show the cached version of the example.com website.
 
-#DNS Enumeration
+# DNS Enumeration
 
 
-##DNS Recon
+## DNS Recon
 provides the ability to perform:
 Check all NS records for zone transfers
 Enumerate general DNS records for a given domain (MX, SOA, NS, A, AAAA, SPF , TXT)
 Perform common SRV Record Enumeration
 Top level domain expansion
 ## OUTPUT:
-<img width="960" height="799" alt="image" src="https://github.com/user-attachments/assets/36b91d6f-59ec-4313-af97-5058c64c9a00" />
+Command: `dnsrecon -d google.com` (run in GitHub Codespaces, Ubuntu)
+
+![dnsrecon output](images/dnsrecon.png)
 
 
-##dnsenum
+## dnsenum
 
 Dnsenum is a multithreaded perl script to enumerate DNS information of a domain and to discover non-contiguous ip blocks. The main purpose of Dnsenum is to gather as much information as possible about a domain. The program currently performs the following operations:
 
@@ -92,7 +94,7 @@ Write to domain_ips.txt file ip-blocks.
 This program is useful for pentesters, ethical hackers and forensics experts. It also can be used for security tests.
 <img width="902" height="896" alt="image" src="https://github.com/user-attachments/assets/40c401c6-7ea1-4e56-91be-02311a0d9ada" />
 
-##SMTP User Enumeration – smtp-user-enum
+## SMTP User Enumeration – smtp-user-enum
 ## Create username list and VRFY enumeration
 
 
@@ -104,16 +106,16 @@ This program is useful for pentesters, ethical hackers and forensics experts. It
 <img width="764" height="412" alt="image" src="https://github.com/user-attachments/assets/99f6ff2c-9a9b-4384-bba4-f2f4b0ceddfe" />
 
 
-##EXPN enumeration
+## EXPN enumeration
 
 <img width="746" height="377" alt="image" src="https://github.com/user-attachments/assets/a65892bd-a268-438a-b7ac-c380f50bd2d9" />
 
 
-##Telnet for SMTP Enumeration
+## Telnet for SMTP Enumeration
 
 <img width="448" height="390" alt="image" src="https://github.com/user-attachments/assets/6ff86eae-c98e-4988-8656-a0bd6f5791e0" />
 
-##Nmap – smtp-enum-users.nse
+## Nmap – smtp-enum-users.nse
 
 
 <img width="690" height="192" alt="image" src="https://github.com/user-attachments/assets/92ac1b92-5e57-4d6a-8761-09dc29ad6c10" />
